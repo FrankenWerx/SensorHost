@@ -10,7 +10,7 @@ Custom ESPHome presence + environment sensor built on the Seeed XIAO ESP32-C3 or
 
 **What you need:** The board, a USB-C power source, and your home WiFi password.
 
-**Prerequisite:** The ESPHome add-on must be installed in your Home Assistant instance (not just the ESPHome integration). If you're not sure, check Settings → Add-ons in Home Assistant and look for ESPHome.
+**Prerequisite:** The ESPHome Device Builder app must be installed in your Home Assistant instance (not just the ESPHome integration). If you're not sure, check Settings → Apps in Home Assistant and look for ESPHome Device Builder. (Home Assistant 2026.2 renamed add-ons to apps.)
 
 ### Step 1 — Power on the board
 
@@ -18,9 +18,7 @@ Plug in via USB-C. The status LED will light up.
 
 ### Step 2 — Connect to the setup network
 
-**On Android (easiest):** Open Chrome, go to [improv-wifi.com](https://www.improv-wifi.com/), and follow the Bluetooth prompts to enter your WiFi credentials.
-
-**On any device:** Look for a WiFi network called **"SensorHost Setup"** in your WiFi settings. Connect to it (password provided separately). Your device should automatically open a setup page — if it doesn't, open a browser and go to `192.168.4.1`. Enter your home WiFi network name and password.
+On any phone, tablet or computer, look for a WiFi network called **"SensorHost Setup"** in your WiFi settings. Connect to it (password provided separately). Your device should automatically open a setup page — if it doesn't, open a browser and go to `192.168.4.1`. Enter your home WiFi network name and password.
 
 ### Step 3 — Done
 

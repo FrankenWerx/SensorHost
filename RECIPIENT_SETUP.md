@@ -14,10 +14,10 @@ You'll need:
 - A USB-C power adapter or cable (any phone charger works)
 - Your home WiFi name and password
 - Home Assistant running on your network
-- The **ESPHome add-on** installed in Home Assistant
+- The **ESPHome Device Builder app** installed in Home Assistant
 
 **Check that ESPHome is installed:**
-In Home Assistant, go to **Settings → Add-ons** and look for **ESPHome** in your installed add-ons list. If it's not there, click **Add-on Store**, search for ESPHome, install it, and start it before continuing.
+In Home Assistant, go to **Settings → Apps** and look for **ESPHome Device Builder** in your installed apps. If it's not there, click **Install app**, search for ESPHome Device Builder, install it, and start it before continuing. (Home Assistant 2026.2 renamed add-ons to apps. On an older version, read "Add-ons" for "Apps".)
 
 ---
 
@@ -29,18 +29,7 @@ Plug the board into any USB-C power source. The LED will light up. Give it about
 
 ## Step 2 — Connect the board to your WiFi
 
-Choose the method that matches your phone or computer:
-
-### Option A — Android phone with Chrome (easiest)
-
-1. Open **Google Chrome** on your Android phone.
-2. Go to **[improv-wifi.com](https://www.improv-wifi.com)**.
-3. Click **Connect device to WiFi**.
-4. Select **SensorHost** from the Bluetooth device list.
-5. Enter your home WiFi name and password when prompted.
-6. Done — the board will connect automatically.
-
-### Option B — Any phone or computer
+Use any phone, tablet or computer with WiFi. Your WiFi password goes straight to the board over its own setup network and never passes through a website.
 
 1. Open your WiFi settings.
 2. Connect to the network named **"SensorHost Setup"**.
@@ -54,7 +43,7 @@ Choose the method that matches your phone or computer:
 ## Step 3 — Add it to Home Assistant
 
 1. Open **Home Assistant**.
-2. Go to **Settings → Add-ons → ESPHome** and click **Open Web UI**.
+2. Go to **Settings → Apps → ESPHome Device Builder** and click **Open Web UI**.
 3. You should see a **"Discovered"** device called **SensorHost xxxxxx** (the last six characters are unique to your board) with a **Take control** button (older versions call it **Adopt**).
 
    > If it doesn't appear within 2 minutes, try refreshing the page.
@@ -106,7 +95,7 @@ Wait 60 seconds after powering on and try again. If it still doesn't appear, unp
 Open a browser manually and go to `192.168.4.1`.
 
 **Board doesn't appear in ESPHome after connecting to WiFi**
-Make sure your phone/computer is back on your home WiFi (not still on "SensorHost Setup"). Refresh the ESPHome dashboard. If it still doesn't show, confirm the ESPHome add-on (not just the ESPHome integration) is installed and running.
+Make sure your phone/computer is back on your home WiFi (not still on "SensorHost Setup"). Refresh the ESPHome dashboard. If it still doesn't show, confirm the ESPHome Device Builder app (not just the ESPHome integration) is installed and running.
 
 **I installed an update but the new feature isn't there**
 ESPHome only re-downloads the configuration from GitHub once a day. Wait a day and click **Install** again, or ask the person who gave you the board for the one-time YAML change that forces a fresh download.
@@ -115,4 +104,4 @@ ESPHome only re-downloads the configuration from GitHub once a day. Wait a day a
 Open the device in Home Assistant and press **Reboot**. If it happens again, let the person who gave you the board know.
 
 **"Take control" (or "Adopt") button never appears**
-The board may have connected to your WiFi but ESPHome isn't running. Go to Settings → Add-ons → ESPHome and make sure it shows as **Running**.
+The board may have connected to your WiFi but ESPHome isn't running. Go to Settings → Apps → ESPHome Device Builder and make sure it shows as **Running**.
