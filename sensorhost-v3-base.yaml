@@ -15,7 +15,7 @@ esphome:
   name_add_mac_suffix: true
   project:
     name: "FrankenWerx.sensorhost"
-    version: "1.0.6"
+    version: "1.0.7"
 
 logger:
 
@@ -32,9 +32,6 @@ wifi:
     password: "${ap_password}"
 
 captive_portal:
-
-esp32_improv:
-  authorizer: none
 
 i2c:
   - id: "AHT20"

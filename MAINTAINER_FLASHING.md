@@ -100,7 +100,7 @@ Checklist before the board leaves your hands:
 
 - [ ] Board tested and booting cleanly
 - [ ] Recipient confirmed to have **Home Assistant** running
-- [ ] Recipient confirmed to have the **ESPHome add-on** installed (Settings → Add-ons in HA — not just the ESPHome integration)
+- [ ] Recipient confirmed to have the **ESPHome Device Builder app** installed (Settings → Apps in HA — not just the ESPHome integration)
 - [ ] AP password communicated to recipient (written on the box, in a note, or texted)
 - [ ] Printed or digital copy of the recipient setup guide included
 
@@ -151,7 +151,7 @@ Flashing the repo config this way removes any API encryption key the dashboard a
 | No COM port in Device Manager | Try bootloader mode: hold BOOT, plug in, release BOOT |
 | `esphome: command not found` | Run `pip install esphome` or use the HA add-on |
 | Compile error about `packages:` | Ensure you have a recent ESPHome version (`esphome version` should be 2023.x or later) |
-| Board not appearing in HA after provisioning | Confirm ESPHome **add-on** is installed, not just the integration |
+| Board not appearing in HA after provisioning | Confirm the ESPHome Device Builder **app** is installed, not just the integration |
 | AP not broadcasting after flash | Check serial output; board may have picked up a cached WiFi credential — re-flash to clear |
 | Dashboard shows the board **Offline** while Home Assistant still gets data | The dashboard finds boards by mDNS, which does not cross subnets/VLANs (or escape a metal enclosure). Add `use_address: <board IP>` under `wifi:` in the device YAML, or flash from the CLI with `--device <board IP>` |
 | Some sensors stop updating while the LD2410 keeps going | ESP32-C6 silicon fault ([esp-idf#19036](https://github.com/espressif/esp-idf/issues/19036)): the clock behind ESPHome's scheduler jumps backward, so polled sensors wait until it catches up. Updating ESPHome does not fix it. `sensorhost-v3-c6.yaml` includes `clock_guard`, which steps the clock forward again, and `loop_watchdog`, which reboots the board if the repair fails. **Clock Corrections** and **Scheduler Stalls** in the device's diagnostics count each event. The C3 is not affected |
